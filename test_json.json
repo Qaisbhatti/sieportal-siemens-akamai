@@ -1,0 +1,360 @@
+{
+    "regionId": "ca",
+    "products": [
+        {
+            "productPrice": {
+                "uiValueListPrice": "",
+                "priceBrackets": [],
+                "uiValueCustomerPrice": "",
+                "uiValueLineItemPrice": "",
+                "priceGroupLabel": "Price Group",
+                "priceGroupContent": "71",
+                "priceUnit": 1,
+                "discounts": [],
+                "totalDiscountValue": "",
+                "uiSurchargesHeader": [
+                    "Raw Material",
+                    "Listing",
+                    "Weight in Kg",
+                    "Surcharge in %",
+                    "Surcharge"
+                ],
+                "surcharges": [],
+                "uiSurchargesFooter": "Sum",
+                "uiSurchargesFootnote": "The daylistings are the base for the metal surcharge",
+                "totalSurchargeValue": "",
+                "isAddToCartVisible": true,
+                "warnings": [],
+                "productQuantityOrderLimit": null,
+                "showQuantityUnit": false,
+                "priceVisibility": "BothPricesHidden"
+            },
+            "skip": null,
+            "productInformation": {
+                "isMandatoryConfigureButtonVisible": false,
+                "isOptionalConfigureButtonVisible": false,
+                "productFamily": "Ordering Data Overview",
+                "sourceSystem": "QuickUpdate",
+                "productIdentifiers": {
+                    "ean": "4034106459581",
+                    "upc": "195125037045",
+                    "articleNumber": "6BK1638-0XA50-0AA0",
+                    "mlfb": "6BK1638-0XA50-0AA0",
+                    "productRelationsCounts": {
+                        "accessories": 0,
+                        "componentParts": 0,
+                        "additionalMandatoryProducts": 0,
+                        "selectableMandatoryProducts": 0,
+                        "similarProducts": 0,
+                        "serviceProducts": 0,
+                        "compatibleProducts": 0
+                    },
+                    "mlfbOptionCodes": "",
+                    "marketFacingNumber": null,
+                    "omsProductNumber": null
+                },
+                "materials": {
+                    "roHsConformityDate": "2019-08-27T00:00:00+00:00",
+                    "uiRoHsConformityDate": "Since: 08/27/2019",
+                    "materialType": "",
+                    "metalFactor": "",
+                    "rawMaterialDiscountEnabled": false,
+                    "rawMaterials": []
+                },
+                "picturesInformations": {
+                    "hasExactPicture": false,
+                    "numberOfPictures": 1,
+                    "thumbnailUrl": "https://mall.industry.siemens.com/mall/collaterals/files/187/jpg/08/17/G_D211_XX_00403t.jpg",
+                    "thumbnailFilename": "08/17/G_D211_XX_00403t.jpg",
+                    "imageUrl": "https://mall.industry.siemens.com/mall/collaterals/files/187/jpg/08/17/G_D211_XX_00403i.jpg",
+                    "imageFilename": "08/17/G_D211_XX_00403i.jpg"
+                },
+                "dangerousGood": "N",
+                "dangerousGoodInfo": "",
+                "pdfDatasheetUrl": null,
+                "datasheetServiceType": "none",
+                "isTechDataVisible": false,
+                "deliveryAndLogistic": {
+                    "countryOfOrigin": "DE",
+                    "uiCountryOfOrigin": "Germany",
+                    "deliveryTime": 8,
+                    "uiDeliveryTimeValue": "8 Day/Days",
+                    "deliveryTimeUnit": null,
+                    "isReturnable": false,
+                    "uiIsReturnable": "No",
+                    "preferenceCountry": "AL AND BA CA CAM CH CL DZ EG GB GE IL IS JO JP KR LB LI MA MD ME MK MX NO RS SAD SG TN TR UA VN XK",
+                    "preferenceRight": "N N N N N N N N N N N N N N N N N N N N N N N N N N N N N N N N",
+                    "repairCode": "",
+                    "storageLocations": [],
+                    "uniqueCode": null,
+                    "amendmentDate": "0001-01-01T00:00:00",
+                    "esn": null,
+                    "dissolvingType": null,
+                    "repairTime": 0
+                },
+                "classifications": [
+                    {
+                        "system": "eClass",
+                        "number": "27-24-22-92",
+                        "version": "9.1"
+                    },
+                    {
+                        "system": "eClass",
+                        "number": "27-24-22-92",
+                        "version": "9"
+                    },
+                    {
+                        "system": "eClass",
+                        "number": "27-24-92-90",
+                        "version": "8"
+                    },
+                    {
+                        "system": "eClass",
+                        "number": "27-24-92-90",
+                        "version": "7.1"
+                    },
+                    {
+                        "system": "eClass",
+                        "number": "27-24-92-90",
+                        "version": "6"
+                    },
+                    {
+                        "system": "eClass",
+                        "number": "27-24-22-92",
+                        "version": "14"
+                    },
+                    {
+                        "system": "eClass",
+                        "number": "27-24-22-92",
+                        "version": "12"
+                    },
+                    {
+                        "system": "ETIM",
+                        "number": "EC002584",
+                        "version": "9"
+                    },
+                    {
+                        "system": "ETIM",
+                        "number": "EC002584",
+                        "version": "8"
+                    },
+                    {
+                        "system": "ETIM",
+                        "number": "EC002584",
+                        "version": "7"
+                    },
+                    {
+                        "system": "ETIM",
+                        "number": "EC002584",
+                        "version": "10"
+                    }
+                ],
+                "accessoriesAvailable": false,
+                "catalogId": "ST80.1",
+                "groupClassificationKey": "R220",
+                "headQuarterPriceGroup": "2MD",
+                "isSoftware": false,
+                "packageDownloadable": false,
+                "minimumOrderQuantity": 1,
+                "overViewNodeId": 10007509,
+                "orderScaling": 1,
+                "masterNodeId": 10007509,
+                "description": "SIMATIC MICRO-DRIVE SBS1-50, PDC shield bracket set with bracket length 50 mm 1 terminal clamp 20 mm, 2 terminal clamps 12 mm, 1 grounding strap",
+                "descriptionsLocalized": {
+                    "EN": "SIMATIC MICRO-DRIVE SBS1-50, PDC shield bracket set with bracket length 50 mm 1 terminal clamp 20 mm, 2 terminal clamps 12 mm, 1 grounding strap",
+                    "FR": "SIMATIC MICRO-DRIVE SBS1-50, kit d'\u00e9trier de blindage avec longueur d'\u00e9trier 50mm 1 \u00e9trier de serrage 20mm, 2 \u00e9triers de serrage 12mm, 1 bracelet antistatique de mise \u00e0 la terre",
+                    "DE": "SIMATIC MICRO-DRIVE SBS1-50, PDC shield bracket set with bracket length 50 mm 1 terminal clamp 20 mm, 2 terminal clamps 12 mm, 1 grounding strap",
+                    "ES": "SIMATIC MICRO-DRIVE SBS1-50, PDC shield bracket set with bracket length 50 mm 1 terminal clamp 20 mm, 2 terminal clamps 12 mm, 1 grounding strap"
+                },
+                "customizedProductDescription": [],
+                "pricingParameters": {
+                    "mappedRegionalPriceGroup": null,
+                    "siiMotorBaseMaterial": null
+                },
+                "obligationCategory": "-1",
+                "uiObligationCategory": "Not available",
+                "priceGroup": "71",
+                "productGroup": "MC1300",
+                "purchaseKeyNumber": "MKA",
+                "productClass": "A",
+                "uiProductClass": "A: Standard product which is a stock item could be returned within the returns guidelines/period.",
+                "discountSchedule": "",
+                "salesTaxClass": "",
+                "packagingAndDimensions": {
+                    "packageLength": 240.0,
+                    "packageHeight": 20.0,
+                    "packageWidth": 300.0,
+                    "packageSizeUnitOfMeasure": "MM",
+                    "standardPackageQuantity": 1,
+                    "uiStandardPackageQuantity": "1 EA",
+                    "productPackageSizeAvailable": true,
+                    "netWeight": 0.11,
+                    "uiNetWeightValue": "0.110 Kg",
+                    "unitOfMeasure": "EA",
+                    "length": 0.0,
+                    "width": 0.0,
+                    "height": 0.0,
+                    "weightMeasureOfUnit": "KG",
+                    "packagingUnit": "ST",
+                    "uiPackagingUnit": "1 EA",
+                    "packagingType": "PAK",
+                    "packageQuantityLarge": 0,
+                    "uiPackagingDimension": "240.00 x 300.00 x 20.00 mm"
+                },
+                "configuration": {
+                    "productOptions": [],
+                    "configurableTickets": false,
+                    "configurableZOptions": false,
+                    "cisErrorMessage": null,
+                    "configuratorId": 1,
+                    "kmat": "",
+                    "quickOrderCompleteKey": "",
+                    "configurationState": "NotConfigurable",
+                    "bodyMlfb": "6BK1638-0XA50-0AA0",
+                    "isVariant": false,
+                    "kbValidation": false,
+                    "hasConfigurationProblems": false
+                },
+                "exportControlCodes": [
+                    {
+                        "code": "N",
+                        "system": "AL"
+                    },
+                    {
+                        "code": "N",
+                        "system": "ECCN"
+                    }
+                ],
+                "uiExportControlValue": "AL : N / ECCN : N",
+                "regionSpecificOptions": [
+                    {
+                        "key": 1,
+                        "value": "MC1300"
+                    },
+                    {
+                        "key": 2,
+                        "value": "RGCA_005"
+                    }
+                ],
+                "lifeCycle": {
+                    "currentMilestone": {
+                        "id": "P.M300",
+                        "code": "P.M300",
+                        "date": "2019-12-10T00:00:00"
+                    },
+                    "mileStone400ExpirationDate": "0001-01-01T00:00:00",
+                    "successor": null,
+                    "substitute": null,
+                    "pmdSuccessorFlag": null,
+                    "successorHint": "",
+                    "mileStones": [
+                        {
+                            "id": "Q.P.M280",
+                            "code": "Q.P.M280",
+                            "date": "2019-12-10T00:00:00+00:00"
+                        },
+                        {
+                            "id": "P.M300",
+                            "code": "P.M300",
+                            "date": "2019-12-10T00:00:00+00:00"
+                        }
+                    ],
+                    "successorHintParameter": null,
+                    "plmEffectiveLabel": null,
+                    "plmEffectiveDate": "0001-01-01T00:00:00",
+                    "phasedOutSinceDate": "0001-01-01T00:00:00",
+                    "cancellationDate": "0001-01-01T00:00:00",
+                    "deliveryRelease": false,
+                    "listCodeDate": "0001-01-01T00:00:00",
+                    "marketingRelease": false,
+                    "phasedOut": false
+                },
+                "commodityCode": "85389099",
+                "sparepart": {
+                    "sparepartType": "NP",
+                    "serviceFlag": "",
+                    "sparePartOrgId": null,
+                    "repairOrgid": null,
+                    "repurchaseOrgid": null,
+                    "prefCountryOfOrigin": "",
+                    "sparePartDeliveryTime": 0,
+                    "repairDeliveryTime": 0,
+                    "repurchaseDeliveryTime": 0,
+                    "returnMessage": "PMD Online Zugriff erfolgreich 6BK16380XA500AA0, , , RGCA.",
+                    "servicesAvailable": true,
+                    "sparePartMinimumOrderQuantity": 0,
+                    "repairMinimumOrderQuantity": 0,
+                    "repurchaseMinimumOrderQuantity": 0,
+                    "repurchasePackagingUnit": null,
+                    "sparePartPackagingUnit": null,
+                    "repairPackagingUnit": null
+                },
+                "remarks": null,
+                "orderBan": false,
+                "swClass": null,
+                "gma": 0,
+                "isAvailableInCatalog": true,
+                "isSaleable": true,
+                "quantityUnit": null,
+                "clusterNumbers": [],
+                "isValveTaggable": false,
+                "regionSpecificPriceGroup": "71",
+                "tplOrgId": null,
+                "materialShortText": "SIMATIC PDC Shield-Bracket-Set-50mm",
+                "reachData": [
+                    {
+                        "code": "3921",
+                        "uiText": "Lead CAS-No. 7439-92-1 > 0,1 % (w / w)",
+                        "uiTooltip": "Information obligation imposed by Article 33, REACH Regulation: This product includes one or several articles in which the following substance of the candidate list is contained in concentrations higher than 0,1% weight by weight (w/w):\nLead\nBased on the information currently available, we assume that these substances do not pose any risk if the articles are used as intended (including disposal). Please also refer to product documentation."
+                    },
+                    {
+                        "code": "0057",
+                        "uiText": "4,4'-isopropylidenediphenol (Bisphenol A, BPA) CAS-No. 80-05-7 > 0,1 % (w / w)",
+                        "uiTooltip": "Information obligation imposed by Article 33, REACH Regulation: This product includes one or several articles in which the following substance of the candidate list is contained in concentrations higher than 0,1% weight by weight (w/w):\n4,4'-isopropylidenediphenol (Bisphenol A, BPA)\nBased on the information currently available, we assume that these substances do not pose any risk if the articles are used as intended (including disposal). Please also refer to product documentation."
+                    }
+                ],
+                "dosProduct": false,
+                "dosProductInfo": null,
+                "isHandledAsSparePart": false,
+                "cisErrorMessage": null,
+                "scipNumber": null
+            },
+            "itemId": "1",
+            "originalArticleNumber": "6BK1638-0XA50-0AA0",
+            "originalOptionDescriptions": "",
+            "errorAndWarningHints": [],
+            "customerArticleNumber": null,
+            "visiblityMode": 0,
+            "ifaNumber": null,
+            "isLocalProduct": false,
+            "vendorOrgId": "AV000624",
+            "localOrgId": null,
+            "articleNumberAnalysis": {
+                "formatedArticleNumber": "6BK1638-0XA50-0AA0",
+                "sortableArticleNumber": "6BK16380XA500AA0",
+                "mlfb": "6BK1638-0XA50-0AA0",
+                "mlfbOptionCodes": "",
+                "isMlfb": true,
+                "articleNumberValidationErrors": []
+            },
+            "isConfigurationVisible": false,
+            "showConfigureLink": false,
+            "showConfigureButton": false,
+            "configureLink": null,
+            "mlfb": "6BK1638-0XA50-0AA0",
+            "relationType": null,
+            "url": null,
+            "isEcoLabelProduct": false
+        }
+    ],
+    "responseTimeMallAuthorizationInMs": 4,
+    "responseTimeMallProductServiceInMs": 37,
+    "responseTimeGetProductsInMs": 123,
+    "responseTotalTimeGetPricesWithAdditionalDataInMs": 34,
+    "responseTimeMallPricingServiceInMs": 14,
+    "daylistingLabel": "CommonLabel#PItdatbftms",
+    "daylistingLabelText": "*) The basic official price is the base for the metal surcharge. To calculate the basic official price for copper, Siemens uses LME\u2019s data and trademarks within the scope of a license granted by LME, LME has no involvement and accepts no responsibility to any third party in connection with the use of data and trademarks, onward distribution of data and trademarks by third parties is not permitted.",
+    "language": "en",
+    "sapAccountId": "CAGuest1",
+    "countryCode": "CA"
+}
